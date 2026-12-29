@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-28",
-  "night_price": 22737.0,
-  "actual_open": 22656.0,
-  "bull_pct": 39.57,
-  "cp_ratio": 58.0,
+  "date": "2026-12-29",
+  "night_price": 22463.0,
+  "actual_open": 22552.0,
+  "bull_pct": 42.46,
+  "cp_ratio": 51.0,
   "div_pts": 0.0,
-  "north_flow": 6.64
+  "north_flow": -4.03
 }
